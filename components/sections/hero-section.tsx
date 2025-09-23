@@ -37,17 +37,22 @@ export function HeroSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center space-y-8">
           {/* Main Content */}
-          <div className="space-y-6">
-            <div className="space-y-4">
-              <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold text-balance">
-                <span className="text-foreground">Software Engineer</span>
-                <br />
-                <span className="text-gradient">& AI Specialist</span>
-              </h1>
-              <p className="text-xl sm:text-2xl text-muted-foreground max-w-3xl mx-auto text-balance">
-                Crafting innovative solutions in software development,
-                artificial intelligence, automation, and cybersecurity
-              </p>
+          <div className="space-y-6 mt-2">
+            <div className="lg:flex md:block">
+              <div className="space-y-4">
+                <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold text-balance">
+                  <span className="text-foreground">Fabin Ziyad</span>
+                  <br />
+                  <span className="text-gradient">Software Engineer</span>
+                </h1>
+                <p className="text-xl sm:text-2xl text-muted-foreground max-w-3xl mx-auto text-balance">
+                  Crafting innovative solutions in software development,
+                  artificial intelligence, automation, and cybersecurity
+                </p>
+              </div>
+              <div className="flex justify-center space-y-4 mt-3">
+                <img src="./placeholder-user.jpg" className="lg:w-[180px] w-[100px] lg:h-[180px] h-[100px] rounded-full" alt="" />
+              </div>
             </div>
 
             {/* CTA Buttons */}
@@ -99,13 +104,13 @@ export function HeroSection() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto mt-16">
             <GlassmorphismCard hover className="text-center">
               <div className="space-y-2">
-                <div className="text-3xl font-bold text-primary">5+</div>
+                <div className="text-3xl font-bold text-primary">3+</div>
                 <div className=" text-muted-foreground">Years Experience</div>
               </div>
             </GlassmorphismCard>
             <GlassmorphismCard hover className="text-center">
               <div className="space-y-2">
-                <div className="text-3xl font-bold text-primary">50+</div>
+                <div className="text-3xl font-bold text-primary">10+</div>
                 <div className=" text-muted-foreground">Projects Completed</div>
               </div>
             </GlassmorphismCard>

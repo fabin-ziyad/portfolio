@@ -2,134 +2,10 @@
 
 import { GlassmorphismCard } from "@/components/glassmorphism-card";
 import { Badge } from "@/components/ui/badge";
-import { Progress } from "@/components/ui/progress";
-import { Code, Database, Shield, Cpu, Cloud, Zap } from "lucide-react";
+import { skillCategories } from "@/utils/constant";
 
-const skillCategories = [
-  {
-    title: "Frontend Development",
-    icon: Code,
-    skills: [
-      { name: "React/Next.js", level: 95 },
-      { name: "TypeScript", level: 90 },
-      { name: "Tailwind CSS", level: 95 },
-      { name: "Vue.js", level: 80 },
-    ],
-    technologies: [
-      "React",
-      "Next.js",
-      "TypeScript",
-      "JavaScript",
-      "HTML5",
-      "CSS3",
-      "Tailwind",
-      "Vue.js",
-      "Nuxt.js",
-    ],
-  },
-  {
-    title: "Backend Development",
-    icon: Database,
-    skills: [
-      { name: "Node.js", level: 90 },
-      { name: "Python", level: 85 },
-      { name: "PostgreSQL", level: 88 },
-      { name: "MongoDB", level: 82 },
-    ],
-    technologies: [
-      "Node.js",
-      "Express",
-      "Python",
-      "Django",
-      "FastAPI",
-      "PostgreSQL",
-      "MongoDB",
-      "Redis",
-      "GraphQL",
-    ],
-  },
-  {
-    title: "AI & Machine Learning",
-    icon: Cpu,
-    skills: [
-      { name: "TensorFlow", level: 85 },
-      { name: "PyTorch", level: 80 },
-      { name: "OpenAI APIs", level: 90 },
-      { name: "LangChain", level: 85 },
-    ],
-    technologies: [
-      "TensorFlow",
-      "PyTorch",
-      "OpenAI",
-      "LangChain",
-      "Hugging Face",
-      "Scikit-learn",
-      "Pandas",
-      "NumPy",
-    ],
-  },
-  {
-    title: "DevOps & Cloud",
-    icon: Cloud,
-    skills: [
-      { name: "Docker", level: 88 },
-      { name: "AWS", level: 85 },
-      { name: "Kubernetes", level: 75 },
-      { name: "CI/CD", level: 90 },
-    ],
-    technologies: [
-      "Docker",
-      "AWS",
-      "Azure",
-      "GCP",
-      "Kubernetes",
-      "Terraform",
-      "Jenkins",
-      "GitHub Actions",
-      "Vercel",
-    ],
-  },
-  {
-    title: "Cybersecurity",
-    icon: Shield,
-    skills: [
-      { name: "Penetration Testing", level: 80 },
-      { name: "Security Auditing", level: 85 },
-      { name: "OWASP", level: 88 },
-      { name: "Cryptography", level: 75 },
-    ],
-    technologies: [
-      "OWASP",
-      "Burp Suite",
-      "Nmap",
-      "Wireshark",
-      "Metasploit",
-      "Kali Linux",
-      "SSL/TLS",
-      "OAuth",
-    ],
-  },
-  {
-    title: "Automation",
-    icon: Zap,
-    skills: [
-      { name: "Process Automation", level: 90 },
-      { name: "API Integration", level: 95 },
-      { name: "Workflow Design", level: 88 },
-      { name: "Testing Automation", level: 85 },
-    ],
-    technologies: [
-      "Zapier",
-      "Make",
-      "Selenium",
-      "Playwright",
-      "Jest",
-      "Cypress",
-      "GitHub Actions",
-      "Webhooks",
-    ],
-  },
-];
+
+
 
 export function SkillsSection() {
   return (
@@ -163,20 +39,6 @@ export function SkillsSection() {
                   <h3 className="text-xl font-semibold">{category.title}</h3>
                 </div>
 
-                {/* Skill Levels */}
-                <div className="space-y-4">
-                  {category.skills.map((skill) => (
-                    <div key={skill.name} className="space-y-2">
-                      <div className="flex justify-between items-center">
-                        <span className=" font-medium">{skill.name}</span>
-                        <span className=" text-muted-foreground">
-                          {skill.level}%
-                        </span>
-                      </div>
-                      <Progress value={skill.level} className="h-2" />
-                    </div>
-                  ))}
-                </div>
 
                 {/* Technology Tags */}
                 <div className="flex flex-wrap gap-2">
@@ -184,7 +46,7 @@ export function SkillsSection() {
                     <Badge
                       key={tech}
                       variant="secondary"
-                      className="glass-hover"
+                      className="glass-hover-dark transition-duration-500 text-[16px]"
                     >
                       {tech}
                     </Badge>
@@ -204,17 +66,14 @@ export function SkillsSection() {
                 "Agile/Scrum",
                 "Git/GitHub",
                 "REST APIs",
-                "Microservices",
-                "System Design",
                 "Database Design",
                 "Performance Optimization",
                 "Code Review",
-                "Technical Leadership",
                 "Problem Solving",
                 "Team Collaboration",
                 "Continuous Learning",
               ].map((skill) => (
-                <Badge key={skill} variant="outline" className="glass-hover">
+                <Badge key={skill} variant="outline" className="glass-hover-dark text-[16px]">
                   {skill}
                 </Badge>
               ))}
