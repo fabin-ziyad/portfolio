@@ -48,9 +48,6 @@ export function EducationSection() {
                       <div className=" font-medium text-primary">
                         {edu.period}
                       </div>
-                      <div className="text-xs text-muted-foreground mt-1">
-                        GPA: {edu.gpa}
-                      </div>
                     </div>
                   </div>
 
@@ -90,7 +87,9 @@ export function EducationSection() {
 
                     {/* Achievements */}
                     <div className="space-y-3">
-                      <h5 className="font-semibold">Achievements:</h5>
+                      {edu?.achievements?.length>0 && (
+                        <h5 className="font-semibold">Achievements:</h5>
+                      )}
                       <div className="flex flex-wrap gap-2">
                         {edu.achievements.map((achievement) => (
                           <Badge

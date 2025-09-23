@@ -302,7 +302,6 @@
 
   p:hover,
   span:hover,
-  div:hover,
   h1:hover,
   h2:hover,
   h3:hover,
@@ -312,7 +311,7 @@
   li:hover,
   label:hover {
     filter: brightness(1.2) saturate(1.1);
-    text-shadow: 0 0 8px rgba(0, 212, 255, 0.4), 0 0 16px rgba(0, 212, 255, 0.2);
+    text-shadow: 0 0 8px rgba(65, 223, 255, 0.497), 0 0 16px rgba(41, 219, 255, 0.255);
   }
 
   /* Scroll enhancement with lens effect */

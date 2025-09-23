@@ -2,7 +2,7 @@
 
 import { GlassmorphismCard } from "@/components/glassmorphism-card";
 import { Badge } from "@/components/ui/badge";
-import { MapPin, Building } from "lucide-react";
+import { MapPin, Building, Linkedin, Link } from "lucide-react";
 import { experiences } from "@/utils/constant";
 
 export function ExperienceSection() {
@@ -52,10 +52,19 @@ export function ExperienceSection() {
                   <div className="space-y-2">
                     <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
                       <h3 className="text-xl font-bold">{experience.title}</h3>
-                      <div className="flex items-center  text-muted-foreground">
-                        <MapPin className="h-4 w-4 mr-1" />
-                        {experience.location}
+
+                      <div className="flex gap-x-6">
+                        <a href={experience?.website}>
+                          <Link size={20} />
+                        </a>
+                        <a href={experience?.linkedIn}>
+                          <Linkedin size={20} />
+                        </a>
                       </div>
+                    </div>
+                    <div className="flex items-center  text-muted-foreground">
+                      <MapPin className="h-4 w-4 mr-1" />
+                      {experience.location}
                     </div>
                     <div className="flex items-center text-lg font-semibold text-primary">
                       <Building className="h-5 w-5 mr-2" />

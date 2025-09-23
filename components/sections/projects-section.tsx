@@ -30,7 +30,7 @@ export function ProjectsSection() {
               key={category}
               variant="outline"
               size="sm"
-              className="glass-hover border-white/20 hover:bg-white/10 bg-transparent"
+              className="glass-hover-dark border-white/20 hover:bg-white bg-transparent"
             >
               {category}
             </Button>
@@ -59,7 +59,7 @@ export function ProjectsSection() {
                   >
                     <div className="space-y-3">
                       <div className="flex items-center justify-between">
-                        <Badge variant="secondary" className="glass-hover">
+                        <Badge variant="secondary" className="glass-hover-dark">
                           {project.category}
                         </Badge>
                         <div className="flex space-x-2">
@@ -67,7 +67,7 @@ export function ProjectsSection() {
                             <Button
                               variant="ghost"
                               size="sm"
-                              className="glass-hover p-2"
+                              className="glass-hover-dark p-2"
                             >
                               <Github className="h-4 w-4" />
                             </Button>
@@ -76,7 +76,7 @@ export function ProjectsSection() {
                             <Button
                               variant="ghost"
                               size="sm"
-                              className="glass-hover p-2"
+                              className="glass-hover-dark p-2"
                             >
                               <ExternalLink className="h-4 w-4" />
                             </Button>
@@ -85,7 +85,7 @@ export function ProjectsSection() {
                             <Button
                               variant="ghost"
                               size="sm"
-                              className="glass-hover p-2"
+                              className="glass-hoverd-ark p-2"
                             >
                               <Play className="h-4 w-4" />
                             </Button>
@@ -103,7 +103,7 @@ export function ProjectsSection() {
                         <Badge
                           key={tech}
                           variant="outline"
-                          className="glass-hover"
+                          className="glass-hover-dark"
                         >
                           {tech}
                         </Badge>
@@ -119,8 +119,8 @@ export function ProjectsSection() {
                       )}
                       {project.links.github && (
                         <Button
-                          variant="outline"
-                          className="glass-hover border-white/20 hover:bg-white/10 bg-transparent"
+                          variant="secondary"
+                          className="glass-hover-dark border-white/20 hover:bg-white/10 bg-transparent"
                         >
                           <Github className="mr-2 h-4 w-4" />
                           Source Code

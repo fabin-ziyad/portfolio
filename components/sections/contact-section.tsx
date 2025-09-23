@@ -46,30 +46,16 @@ const socialLinks = [
   {
     name: "GitHub",
     icon: Github,
-    href: "https://github.com/johndoe",
-    username: "@johndoe",
+    href: "https://github.com/fabin-ziyad",
+    username: "@fabin-ziyad",
     description: "Open source projects and contributions",
   },
   {
     name: "LinkedIn",
     icon: Linkedin,
-    href: "https://linkedin.com/in/johndoe",
-    username: "John Doe",
+    href: "https://www.linkedin.com/in/fabin-ziyad-439ba7224",
+    username: "Fabin Ziyad",
     description: "Professional network and career updates",
-  },
-  {
-    name: "Twitter",
-    icon: Twitter,
-    href: "https://twitter.com/johndoe",
-    username: "@johndoe",
-    description: "Tech insights and industry thoughts",
-  },
-  {
-    name: "Website",
-    icon: Globe,
-    href: "https://johndoe.dev",
-    username: "johndoe.dev",
-    description: "Personal blog and portfolio",
   },
 ];
 
@@ -213,62 +199,6 @@ export function ContactSection() {
           {/* Contact Info & Social Links */}
           <div className="space-y-8">
             {/* Contact Information */}
-            <GlassmorphismCard className="space-y-6">
-              <div className="space-y-2">
-                <h3 className="text-2xl font-bold flex items-center">
-                  <Mail className="h-6 w-6 mr-3 text-primary" />
-                  Contact Information
-                </h3>
-                <p className="text-muted-foreground">
-                  Prefer direct contact? Reach out through any of these
-                  channels.
-                </p>
-              </div>
-
-              <div className="space-y-4">
-                {contactInfo.map((info) => {
-                  const IconComponent = info.icon;
-                  return (
-                    <a
-                      key={info.label}
-                      href={info.href}
-                      className="flex items-center space-x-4 p-3 rounded-lg glass-hover transition-all duration-200"
-                    >
-                      <div className="p-2 rounded-lg bg-primary/20">
-                        <IconComponent className="h-5 w-5 text-primary" />
-                      </div>
-                      <div>
-                        <div className="font-medium">{info.label}</div>
-                        <div className=" text-muted-foreground">
-                          {info.value}
-                        </div>
-                      </div>
-                    </a>
-                  );
-                })}
-              </div>
-
-              {/* Quick Actions */}
-              <div className="flex flex-col sm:flex-row gap-3 pt-4 border-t border-white/10">
-                <Button
-                  variant="outline"
-                  size="sm"
-                  className="glass-hover border-white/20 hover:bg-white/10 bg-transparent"
-                >
-                  <Calendar className="mr-2 h-4 w-4" />
-                  Schedule Call
-                </Button>
-                <Button
-                  variant="outline"
-                  size="sm"
-                  className="glass-hover border-white/20 hover:bg-white/10 bg-transparent"
-                >
-                  <Mail className="mr-2 h-4 w-4" />
-                  Quick Email
-                </Button>
-              </div>
-            </GlassmorphismCard>
-
             {/* Social Links */}
             <GlassmorphismCard className="space-y-6">
               <div className="space-y-2">
@@ -287,7 +217,7 @@ export function ContactSection() {
                       href={social.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center space-x-4 p-3 rounded-lg glass-hover transition-all duration-200 group"
+                      className="flex items-center space-x-4 p-3 rounded-lg glass-hover-dark transition-all duration-200 group"
                     >
                       <div className="p-2 rounded-lg bg-primary/20 group-hover:bg-primary/30 transition-colors">
                         <IconComponent className="h-5 w-5 text-primary" />
@@ -330,7 +260,7 @@ export function ContactSection() {
                 <Button
                   variant="outline"
                   size="lg"
-                  className="glass-hover border-white/20 hover:bg-white/10 bg-transparent"
+                  className="glass-hover-dark border-white/20  bg-transparent"
                 >
                   <Calendar className="mr-2 h-5 w-5" />
                   Book a Consultation

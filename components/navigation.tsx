@@ -11,7 +11,7 @@ const navItems = [
   { name: "Experience", href: "#experience" },
   { name: "Education", href: "#education" },
   { name: "Contact", href: "#contact" },
-  { name: "Blog", href: "#blog" },
+  // { name: "Blog", href: "#blog" },
 ];
 
 export function Navigation() {

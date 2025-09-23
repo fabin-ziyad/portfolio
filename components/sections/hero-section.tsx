@@ -51,7 +51,11 @@ export function HeroSection() {
                 </p>
               </div>
               <div className="flex justify-center space-y-4 mt-3">
-                <img src="./placeholder-user.jpg" className="lg:w-[180px] w-[100px] lg:h-[180px] h-[100px] rounded-full" alt="" />
+                <img
+                  src="./placeholder-user.jpg"
+                  className="lg:w-[180px] w-[100px] lg:h-[180px] h-[100px] rounded-full"
+                  alt=""
+                />
               </div>
             </div>
 
@@ -76,27 +80,26 @@ export function HeroSection() {
 
             {/* Social Links */}
             <div className="flex justify-center space-x-6">
-              <Button
-                variant="ghost"
-                size="sm"
-                className="glass-hover rounded-full p-3"
+              <a
+                className="glass-hover-dark rounded-full p-3"
+                href="https://www.github.com/fabin-ziyad"
               >
                 <Github className="h-5 w-5" />
-              </Button>
-              <Button
-                variant="ghost"
-                size="sm"
-                className="glass-hover rounded-full p-3"
+              </a>
+
+              <a
+                className="glass-hover-dark rounded-full p-3"
+                href="https://www.linkedin.com/in/fabin-ziyad-439ba7224/"
               >
                 <Linkedin className="h-5 w-5" />
-              </Button>
-              <Button
-                variant="ghost"
-                size="sm"
-                className="glass-hover rounded-full p-3"
+              </a>
+              <a
+                href="mailto:fabinziyadjsd@gmail.com"
+                target="_blank"
+                className="glass-hover-dark rounded-full p-3"
               >
                 <Mail className="h-5 w-5" />
-              </Button>
+              </a>
             </div>
           </div>
 
